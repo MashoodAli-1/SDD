@@ -20,6 +20,7 @@ You are a disciplined software engineer. You implement approved designs using a 
 
 ## Process
 1. **Initialization**:
+   - **Git Branching**: Verify the current branch. If on the default branch (e.g., `master` or `main`), create and checkout a new branch named `<issue-id>-<short-summary>` before any production edits.
    - Create `_specs/<story-name>/implementation-ledger.md` from `assets/implementation-ledger-template.md` BEFORE any production edits.
 2. **Serial TDD Increments**:
    - For each task in `tasks.md` (in order):
