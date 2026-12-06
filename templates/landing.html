@@ -6,58 +6,61 @@
 
 <section class="hero">
     <div class="hero-inner">
-        <div class="hero-badge">
-            <span class="badge-dot"></span> Free to use · No credit card needed
-        </div>
+        <div class="hero-badge">Free to use · No credit card needed</div>
         <h1 class="hero-title">
             Track every rupee.<br>
-            <em class="text-accent">Know where it goes</em>
+            <span class="hero-title-accent">Know where it goes.</span>
         </h1>
         <p class="hero-subtitle">
-            Spendly helps you log expenses, spot patterns, and stay on budget — without the spreadsheet headache.
+            Spendly helps you log expenses, spot patterns,
+            and stay on budget — without the spreadsheet headache.
         </p>
         <div class="hero-actions">
             <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
-            <a href="#features" class="btn-ghost">See how it works</a>
+            <a href="#features" class="btn-primary">See how it works</a>
         </div>
     </div>
     <div class="hero-visual">
-        <div class="dashboard-mockup" aria-hidden="true">
-            <div class="stat-grid">
-                <div class="stat-card">
-                    <span class="stat-label">This month</span>
-                    <span class="stat-value">₹18,240</span>
-                    <span class="stat-trend positive">+12% vs last</span>
+        <div class="dash">
+            <div class="dash-dots">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </div>
+            <div class="dash-stats">
+                <div class="dash-stat">
+                    <span class="dash-stat-label">This month</span>
+                    <span class="dash-stat-value">₹18,240</span>
+                    <span class="dash-stat-note dash-stat-note--down">+12% vs last</span>
                 </div>
-                <div class="stat-card">
-                    <span class="stat-label">Budget left</span>
-                    <span class="stat-value">₹6,760</span>
-                    <span class="stat-trend positive">43% remaining</span>
+                <div class="dash-stat">
+                    <span class="dash-stat-label">Budget left</span>
+                    <span class="dash-stat-value">₹6,760</span>
+                    <span class="dash-stat-note dash-stat-note--good">43% remaining</span>
                 </div>
-                <div class="stat-card">
-                    <span class="stat-label">Transactions</span>
-                    <span class="stat-value">34</span>
-                    <span class="stat-trend">this month</span>
+                <div class="dash-stat">
+                    <span class="dash-stat-label">Transactions</span>
+                    <span class="dash-stat-value">34</span>
+                    <span class="dash-stat-note">this month</span>
                 </div>
             </div>
-            <div class="category-breakdown">
-                <h4 class="breakdown-title">Categories</h4>
-                <div class="category-row">
-                    <span class="cat-name">Food</span>
-                    <div class="progress-track">
-                        <div class="progress-bar" style="width: 65%; background: var(--color-food);"></div>
+            <div class="dash-cats">
+                <div class="dash-cat-row">
+                    <span class="dash-cat-name">Food</span>
+                    <div class="dash-bar-track">
+                        <div class="dash-bar dash-bar--food" style="width: 75%"></div>
                     </div>
                 </div>
-                <div class="category-row">
-                    <span class="cat-name">Travel</span>
-                    <div class="progress-track">
-                        <div class="progress-bar" style="width: 40%; background: var(--color-travel);"></div>
+                <div class="dash-cat-row">
+                    <span class="dash-cat-name">Travel</span>
+                    <div class="dash-bar-track">
+                        <div class="dash-bar dash-bar--travel" style="width: 50%"></div>
                     </div>
                 </div>
-                <div class="category-row">
-                    <span class="cat-name">Bills</span>
-                    <div class="progress-track">
-                        <div class="progress-bar" style="width: 85%; background: var(--color-bills);"></div>
+                <div class="dash-cat-row">
+                    <span class="dash-cat-name">Bills</span>
+                    <div class="dash-bar-track">
+                        <div class="dash-bar dash-bar--bills" style="width: 38%"></div>
                     </div>
                 </div>
             </div>
