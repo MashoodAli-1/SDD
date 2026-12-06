@@ -1,5 +1,5 @@
 ---
-name: ship
+name: ship-pr
 description: Review, validate, and create PR
 ---
 
